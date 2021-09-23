@@ -11,7 +11,8 @@ License:        GPLv3+ and Python
 URL:            %{ansible_collection_url}
 Source:         https://github.com/ansible-collections/ansible.posix/archive/%{version}/%{name}-%{version}.tar.gz
 
-BuildRequires:  ansible >= 2.9.10
+BuildRequires:  (ansible >= 2.9.10 or ansible-core >= 2.11.0)
+BuildRequires:  ansible-macros
 
 BuildArch:      noarch
 
